@@ -46,7 +46,7 @@ papers:
 
   - title: "A Detailed Study of Interpretability of Deep Neural Network based Top Taggers"
     authors: "<b>Ayush Khot</b>, Mark S. Neubauer, Avik Roy"
-    venue: "Machine Learning: Science and Technology. 2025."
+    venue: "Machine Learning: Science and Technology. 2023."
     image: "/assets/publications/2023_interp_dnn/interp_dnn_diagram.png"
     paper_pdf: "/assets/publications/2023_interp_dnn/interp_dnn.pdf"
     arxiv: "https://arxiv.org/pdf/2210.04371"
